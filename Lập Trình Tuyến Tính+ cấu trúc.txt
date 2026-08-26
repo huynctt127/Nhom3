@@ -1,0 +1,14 @@
+- Lập trình tuyến tính: Chương trình thực hiện các lệnh theo trình tự tuần tự 
+- Đặc trưng: 
++ Đơn giản: Cách tổ chức chương trình dễ hiểu, phù hợp với người mới học
++ Đơn luồng: Các lệnh chủ yếu đucợ thực hiện tuần tự theo một dòng xử lý
++ Ít tổ chức phức tạp: Thường không được chia thành nhiều phần độc lập
+- Ưu điểm: Đơn giản, dễ hiểu 
+- Nhược điểm: Khó áp dụng cho các bài toán và ứng dụng phức tạp 
+- Lập trình cấu trúc: Chương trình được chia thành các phần hoặc các chương trình con
+- Đặc trưng: 
++ Chương trình được chia nhỏ thành các phần hoặc mô-dun
++ Mỗi chương trình con có thể được gọi thực hiện nhiều lần 
++ Cung cấp một số cấu trúc lệnh điều khiển chương trình 
+- Ưu điểm: Dễ hiểu, dễ theo dõi, tư duy giải thuật rõ ràng 
+- Nhược điểm: Không hỗ trợ tốt việc sử dụng lại mã nguồn, không phù hợp với các phần mềm lớn, phức tạp
