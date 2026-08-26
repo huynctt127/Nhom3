@@ -1,0 +1,32 @@
+1. Trừu tượng hóa đối tượng theo chức năng
+Khái niệm:
+-Là quá trình mô hình hóa phương thức của lớp dựa trên các hành động của các đối tượng.
+Các bước:
+-Tập hợp tất cả các hành động có thể có của các đối tượng.
+-Nhóm các đối tượng có hoạt động tương tự nhau.
+-Mỗi nhóm đối tượng đề xuất một lớp tương ứng.
+-Các hành động chung của nhóm đối tượng → trở thành phương thức của lớp.
+Ví dụ: Ô tô
+Các chức năng chung:
+-Khởi động máy.
+-Chạy.
+-Dừng lại.
+-Tắt máy.
+Một số chức năng riêng của một số xe:
+-Giấu đèn pha.
+-Tự bật đèn pha.
+-Tự động phát tín hiệu báo động.
+2. Trừu tượng hóa đối tượng theo dữ liệu
+Khái niệm:
+-Là quá trình mô hình hóa các thuộc tính của lớp dựa trên các thuộc tính của các đối tượng tương ứng.
+Ví dụ: Ô tô
+Các thuộc tính chung:
+-Nhãn hiệu.
+-Màu sắc.
+-Giá bán.
+-Công suất động cơ.
+Một số thuộc tính riêng của một số xe:
+-Dàn nghe nhạc.
+-Màn hình xem tivi.
+-Kính chống hẳn...
+-Chống đạn...
