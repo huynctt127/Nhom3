@@ -1,0 +1,28 @@
+Phương pháp tiếp cận hướng đối tượng
+- Phương pháp lập trình hướng đối tượng
++ Khắc phục những hạn chế của lập trình hướng cấu trúc
++ Đóng gói dữ liệu
++ Cho phép sử dụng lại mã nguồn
+- Phương pháp phân tích và thiết kế hướng đối tượng
++ Mô tả bài toán
++ Đặc tả yêu cầu
++ Trích chọn đối tượng
++ Mô hình hoá lớp đối tượng
++ Thiết kế tổng quan
++ Thiết kế chi tiết
+- Tính đa hình:
++ Tính đa hình cho phép các lớp có thể định nghĩa phương thức trùng tên, cùng số lượng và kiểu tham số, cùng kiểu trả về.
++ Khi các lớp kế thừa nhau cùng định nghĩa phương thức đó, gọi là nạp chồng/ghi đè phương thức theo nội dung bài.
++ Khi gọi phương thức trùng tên, chương trình sẽ dựa vào đối tượng đang được gọi để thực hiện phương thức tương ứng của lớp đó
+- Thành phần private:
++ Private là khu vực riêng của lớp, không cho các lớp bên ngoài truy cập trực tiếp.
++ Chỉ được truy nhập bên trong nội bộ lớp.
+- Thường đặt ở private:
++ Các thuộc tính dữ liệu của lớp.
++ Các phương thức trung gian dùng để hỗ trợ tính toán cho các phương thức khác.
+- Thành phần public:
++ Public là khu vực công khai, có thể được truy cập từ bên trong và bên ngoài lớp.
+- Thường đặt ở public:
++ Các phương thức set/get để nhập hoặc xem thuộc tính dữ liệu.
++ Các phương thức cung cấp chức năng, hành vi của đối tượng cho môi trường bên ngoài.
++ Public giúp giao tiếp giữa đối tượng và các chương trình/đối tượng bên ngoài.
