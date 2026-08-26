@@ -1,0 +1,24 @@
+SỰ KẾ THỪA là cơ chế cho phép một lớp mới sử dụng lại các thuộc tính và phương thức của một lớp đã có (Lớp con kế thừa những gì lớp cha có, sau đó có thể bổ sung thêm đặc điểm riêng hoặc thay đổi cách hoạt động)
+Ví dụ:
+Ta có lớp Ấn phẩm (lớp cha):
+Thuộc tính: Số trang, mã số tra cứu, ngày tháng xuất bản, nhà xuất bản, bản quyền
+Trạng thái: Lấy ra, cất đi, đọc
+Sau đó có lớp Tạp chí (Lớp con)
+Ta có lớp tạp chí (lớp con) 
+Thuộc tính: Tên, số kỳ phát hành, các bài viết
+Trạng thái: Đặt mua
+Tạp chí có thể sử dụng: Số trang, mã số tra cứu, ngày tháng xuất bản, nhà xuất bản, bản quyền, lấy ra, cất đi, đọc + Tên, số kỳ phát hành, các bài viết, đặt mua
+
+SỰ ĐÓNG GÓI là một đặc điểm quan trọng của lập trình hướng đối tượng, trong đó: Dữ liệu và các phương thức xử lý dữ liệu được gom lại trong một lớp, đồng thời hạn chế việc truy cập trực tiếp từ bên ngoài vào dữ liệu bên trong.
+Đóng gói = Giấu dữ liệu bên trong + chỉ cho phép truy cập thông qua những cách được quy định.
+Ví dụ:
+Bên trong ATM có rất nhiều thứ:
+Số dư tài khoản
+Thông tin tài khoản
+Cơ sở dữ liệu
+Cách xử lý giao dịch
+Cách kiểm tra mật khẩu...
+Nhưng khi bạn sử dụng ATM, bạn không được tự ý chạm vào dữ liệu bên trong
+ATM gồm: dữ liệu bên trng, só dư, tài khoản, mật khẩu, rút tiền, nạp tiền, kiểm tra số dư
+--> khi chọn Rút tiền, ATM tự xử lý việc kiểm tra số dư, trừ tiền và hiện thông báo số tiền còn lại về máy bạn.
+Đóng gói giúp che giấu chi tiết cài đặt và dữ liệu bên trong đối tượng, bảo vệ dữ liệu khỏi việc truy cập không phù hợp, đồng thời giảm sự phụ thuộc giữa các phần của chương trình nên khi thay đổi bên trong sẽ ít ảnh hưởng đến phần bên ngoài.
