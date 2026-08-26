@@ -1,0 +1,37 @@
+1. Đối tượng
+Đối tượng là các thực thể trong hệ thống hoạt động khi chương trình đang chạy.
+Ví dụ trong slide:
+     Một chiếc xe nhãn hiệu Ford
+     Màu trắng
+     Giá 5000$
+→ Đây là một đối tượng.
+Một đối tượng được xác định bởi 3 yếu tố:
+1. Định danh: xác định đối tượng.
+2. Trạng thái: đặc điểm của đối tượng.
+3. Hoạt động của đối tượng: hoạt động mà đối tượng thực hiện.
+2. Lớp đối tượng
+ Lớp là một khái niệm trừu tượng, dùng để chỉ một tập hợp các đối tượng có mặt trong hệ thống.
+ Ví dụ:
+     “Xe hơi” là một lớp đối tượng dùng để chỉ tất cả các loại xe hơi của cửa hàng.
+3. Thuộc tính và phương thức
+Trong một lớp:
+ Thuộc tính của lớp tương ứng với thuộc tính của các đối tượng.
+ Phương thức của lớp tương ứng với các hành động của đối tượng.
+Một lớp có thể có:
+Trường hợp 1
+Chỉ có thuộc tính, không có phương thức.
+Trường hợp 2
+Chỉ có phương thức, không có thuộc tính.
+Trường hợp 3
+Có cả thuộc tính và phương thức.
+→ Đây là trường hợp phổ biến nhất.
+Trường hợp 4
+Lớp trừu tượng.
+→ Các lớp này không có đối tượng tương ứng.
+4. Quan hệ giữa lớp và đối tượng
+ Lớp là sự trừu tượng hóa của các đối tượng.
+ Đối tượng là một thể hiện của lớp.
+ Đối tượng là một thực thể cụ thể, có thực và tồn tại trong hệ thống.
+ Lớp là một khái niệm trừu tượng.
+ Tất cả các đối tượng thuộc cùng một lớp có cùng các thuộc tính và phương thức.
+ Một lớp là một nguyên mẫu của một đối tượng.
